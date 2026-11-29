@@ -33,7 +33,7 @@
       <rect x="30" y="55" width="390" height="8" rx="4" fill="#0D1117"/>
       <clipPath id="barClip"><rect x="30" y="55" width="390" height="8" rx="4"/></clipPath>
       <g clip-path="url(#barClip)" style="transform-origin: 30px center; animation: barGrow 1s ease 0.3s both">
-        <rect x="30" y="55" width="217.62" height="8" rx="4" fill="#3572A5"/><rect x="247.62" y="55" width="73.32" height="8" rx="4" fill="#3178c6"/><rect x="320.94" y="55" width="34.71" height="8" rx="4" fill="#f1e05a"/><rect x="355.65" y="55" width="26.13" height="8" rx="4" fill="#dea584"/><rect x="381.78" y="55" width="23.79" height="8" rx="4" fill="#4F5D95"/><rect x="405.57" y="55" width="7.41" height="8" rx="4" fill="#e34c26"/><rect x="412.98" y="55" width="4.68" height="8" rx="4" fill="#555555"/><rect x="417.66" y="55" width="2.34" height="8" rx="4" fill="#89e051"/>
+        <rect x="30" y="55" width="218.01" height="8" rx="4" fill="#3572A5"/><rect x="248.01" y="55" width="73.32" height="8" rx="4" fill="#3178c6"/><rect x="321.33" y="55" width="34.32000000000001" height="8" rx="4" fill="#f1e05a"/><rect x="355.65" y="55" width="26.13" height="8" rx="4" fill="#dea584"/><rect x="381.78" y="55" width="23.79" height="8" rx="4" fill="#4F5D95"/><rect x="405.57" y="55" width="7.41" height="8" rx="4" fill="#e34c26"/><rect x="412.98" y="55" width="4.68" height="8" rx="4" fill="#555555"/><rect x="417.66" y="55" width="2.34" height="8" rx="4" fill="#89e051"/>
       </g>
     </g>
 
@@ -42,7 +42,7 @@
         <g opacity="0" style="animation: fadeIn 0.6s ease 0.2s forwards">
           <circle cx="36" cy="81" r="5" fill="#3572A5"/>
           <text x="48" y="85" font-size="12" fill="#C9D1D9">Python</text>
-          <text x="200" y="85" font-size="12" fill="#8B949E" text-anchor="end">55.8%</text>
+          <text x="200" y="85" font-size="12" fill="#8B949E" text-anchor="end">55.9%</text>
         </g>
         <g opacity="0" style="animation: fadeIn 0.6s ease 0.28s forwards">
           <circle cx="236" cy="81" r="5" fill="#3178c6"/>
@@ -52,7 +52,7 @@
         <g opacity="0" style="animation: fadeIn 0.6s ease 0.36s forwards">
           <circle cx="36" cy="109" r="5" fill="#f1e05a"/>
           <text x="48" y="113" font-size="12" fill="#C9D1D9">JavaScript</text>
-          <text x="200" y="113" font-size="12" fill="#8B949E" text-anchor="end">8.9%</text>
+          <text x="200" y="113" font-size="12" fill="#8B949E" text-anchor="end">8.8%</text>
         </g>
         <g opacity="0" style="animation: fadeIn 0.6s ease 0.44s forwards">
           <circle cx="236" cy="109" r="5" fill="#dea584"/>
